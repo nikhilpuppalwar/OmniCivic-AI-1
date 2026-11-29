@@ -42,7 +42,13 @@ def get_fernet_key() -> bytes:
     """
     env_key = os.getenv("LLM_ENCRYPTION_KEY")
     if env_key:
-        return env_key.strip().encode("utf-8")
+        raw = env_key.strip().encode("utf-8")
+        try:
+            Fernet(raw)
+            return raw
+        except Exception:
+            import base64, hashlib
+            return base64.urlsafe_b64encode(hashlib.sha256(raw).digest())
 
     key_file = os.path.join(BASE_DIR, ".secret.key")
     if os.path.exists(key_file):
