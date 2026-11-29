@@ -125,20 +125,27 @@ async def lifespan(application: FastAPI):
             "⚠️  AUTH_MODE=off — all authentication checks bypassed (development only)."
         )
 
-    # Ensure MongoDB indexes on startup
-    await reports_col().create_index("report_id", unique=True)
-    await reports_col().create_index("ward")
-    await reports_col().create_index("status")
-    await incidents_col().create_index("incident_id", unique=True)
-    await incidents_col().create_index("status")
-    await agent_logs_col().create_index("timestamp")
-    await memories_col().create_index("incident_id", unique=True)
+    # Ensure MongoDB indexes & auth bootstrap on startup (gracefully degrade if unreachable)
+    try:
+        await reports_col().create_index("report_id", unique=True)
+        await reports_col().create_index("ward")
+        await reports_col().create_index("status")
+        await incidents_col().create_index("incident_id", unique=True)
+        await incidents_col().create_index("status")
+        await agent_logs_col().create_index("timestamp")
+        await memories_col().create_index("incident_id", unique=True)
 
-    # Auth: indexes, bootstrap admin, demo accounts
-    from auth.service import ensure_indexes, bootstrap_admin, seed_demo_accounts
-    await ensure_indexes()
-    await bootstrap_admin()
-    await seed_demo_accounts()
+        from auth.service import ensure_indexes, bootstrap_admin, seed_demo_accounts
+        await ensure_indexes()
+        await bootstrap_admin()
+        await seed_demo_accounts()
+    except Exception as db_exc:
+        _logger.error(
+            "MongoDB startup initialization failed (%s): %s. "
+            "If using MongoDB Atlas, ensure 0.0.0.0/0 is allowed in Network Access.",
+            type(db_exc).__name__,
+            db_exc,
+        )
 
     yield
     await close_client()

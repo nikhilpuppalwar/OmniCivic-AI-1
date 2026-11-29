@@ -29,7 +29,7 @@ _sync_client: MongoClient | None = None
 def get_client() -> AsyncIOMotorClient:
     global _client
     if _client is None:
-        _client = AsyncIOMotorClient(MONGODB_URI)
+        _client = AsyncIOMotorClient(MONGODB_URI, serverSelectionTimeoutMS=5000)
     return _client
 
 
