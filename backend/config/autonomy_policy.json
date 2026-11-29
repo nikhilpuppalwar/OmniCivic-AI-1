@@ -1,0 +1,85 @@
+{
+  "policy_name": "OmniCivic Calibrated Autonomy Policy",
+  "version": "1.0.0",
+  "autonomous_actions": [
+    {
+      "action": "TRIAGE_AND_PERCEPTION",
+      "description": "Analyze incoming citizen complaint text and images to classify issue type and visual severity.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "GEO_TEMPORAL_CLUSTERING",
+      "description": "Cluster spatial and temporal incident reports into single multi-report groups.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "INVESTIGATION_PLANNING",
+      "description": "Formulate dynamic investigation plan steps and adapt steps based on tool feedback.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "KEYLESS_TOOL_EXECUTION",
+      "description": "Execute read-only external queries (weather, sensitive sites, dependencies, history, distance, memory).",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "ROOT_CAUSE_HYPOTHESIS",
+      "description": "Synthesize infrastructure failure causal chains with mandatory disclaimer tags.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "IMPACT_SCORING",
+      "description": "Compute weighted 6-factor impact score and priority tier.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "RESPONSE_PLAN_DRAFTING",
+      "description": "Draft sequential municipal department actions with topological sort enforcement.",
+      "level": "FULL_AUTONOMY"
+    },
+    {
+      "action": "REQUEST_MORE_EVIDENCE",
+      "description": "Request additional photographic or location evidence when ambiguity exceeds tolerance.",
+      "level": "FULL_AUTONOMY"
+    }
+  ],
+  "human_required_actions": [
+    {
+      "action": "FORMAL_PLAN_APPROVAL",
+      "description": "Approve municipal response plan and authorize departmental dispatch.",
+      "requirement": "MANDATORY_OPERATOR_SIGN_OFF"
+    },
+    {
+      "action": "INCIDENT_CLOSURE_CRITICAL",
+      "description": "Finalize and close high-priority or critical civic incidents.",
+      "requirement": "MANDATORY_OPERATOR_SIGN_OFF"
+    },
+    {
+      "action": "DEPARTMENT_BUDGET_AUTHORIZATION",
+      "description": "Deploy heavy municipal equipment or cross-ward emergency civil contractors.",
+      "requirement": "MANDATORY_OPERATOR_SIGN_OFF"
+    }
+  ],
+  "escalation_triggers": [
+    {
+      "trigger": "CRITIC_UNRESOLVED",
+      "condition": "Critic reflection verdict remains 'unresolved' after maximum revision passes.",
+      "action": "FLAG_FOR_HUMAN_REVIEW"
+    },
+    {
+      "trigger": "LOW_CONFIDENCE",
+      "condition": "Root cause or classification confidence falls below 0.60.",
+      "action": "FLAG_FOR_HUMAN_REVIEW"
+    },
+    {
+      "trigger": "TOOL_FAILURE_DEGRADATION",
+      "condition": "External environmental or spatial tools fail and reasoning degrades to fallback.",
+      "action": "FLAG_FOR_HUMAN_REVIEW"
+    },
+    {
+      "trigger": "LIFE_SAFETY_PROXIMITY",
+      "condition": "Electrical hazards, road cave-ins, or major gas/water pipe bursts within 250m of school or hospital.",
+      "action": "FLAG_FOR_HUMAN_REVIEW"
+    }
+  ]
+}

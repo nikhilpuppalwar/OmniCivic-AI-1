@@ -1,0 +1,721 @@
+{
+  "logs": [
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as BROKEN_STREETLIGHT, MEDIUM severity",
+      "evidence_used": [
+        "Image analysis: streetlight_01.jpg",
+        "Citizen report: CIV-2026-1049",
+        "Visual: Observed defect matching category: broken streetlight",
+        "Visual: Observed severity level assessed as medium",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.87,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T12:53:54.648555+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 1 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.0600, 72.8530)",
+        "Cluster radius: 7.7m"
+      ],
+      "confidence": 0.6,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T12:53:54.654869+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "INDEPENDENT_COMPLAINTS",
+      "evidence_used": [
+        "Cluster size: 2 reports",
+        "Unique issue types: 2 (GARBAGE_OVERFLOW, BROKEN_STREETLIGHT)",
+        "Same-type reports: 1"
+      ],
+      "confidence": 0.5,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T12:53:54.675329+05:30"
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as WATER_LEAKAGE, HIGH severity",
+      "evidence_used": [
+        "Image analysis: leak_01.jpg",
+        "Citizen report: CIV-2026-1001",
+        "Visual: Observed defect matching category: water leakage",
+        "Visual: Observed severity level assessed as high",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.91,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T12:54:39.007556+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 6 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.1190, 72.8471)",
+        "Cluster radius: 42.0m"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T12:54:39.029438+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "evidence_used": [
+        "Cluster size: 7 reports",
+        "Unique issue types: 4 (WATERLOGGING, WATER_LEAKAGE, ROAD_DAMAGE, POTHOLE)",
+        "Same-type reports: 3"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Create incident and proceed to root cause analysis",
+      "timestamp": "2026-10-05T12:54:39.064620+05:30"
+    },
+    {
+      "agent": "Root-Cause Agent",
+      "timestamp": "2026-10-05T12:54:42.792718+05:30",
+      "message": "Formed cascade hypothesis [deterministic_fallback]: Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> POTHOLE. The evidence suggests that WATER_LEAKAGE triggered a chain of downstream effects through Root cause, Prolonged water seepage weakens road sub-base and surface layers. This cascade pattern is consistent with 4 distinct issue types observed within a concentrated geographic area.",
+      "decision": "CASCADE_CHAIN_IDENTIFIED",
+      "evidence_used": [
+        "Tools used: query_dependency_graph, get_weather_forecast, find_nearby_sensitive_sites, get_historical_incidents",
+        "Fallback mode active. Evaluated 7 reports against dependency graph."
+      ],
+      "confidence": 0.58,
+      "recommended_action": "Sequence repairs starting at root node"
+    },
+    {
+      "agent": "Critic / Reflection Agent",
+      "timestamp": "2026-10-05T12:54:42.811544+05:30",
+      "message": "Evaluated hypothesis & plan. Verdict: APPROVED in 1 iteration(s).",
+      "decision": "CRITIC_APPROVED",
+      "evidence_used": [
+        "Issues flagged: 0",
+        "Checks passed: 6/6"
+      ],
+      "confidence": 0.58,
+      "recommended_action": "Approved for response dispatch"
+    },
+    {
+      "agent": "Civic Impact Agent",
+      "timestamp": "2026-10-05T12:54:42.827508+05:30",
+      "message": "Calculated civic threat score 88.2/100 (CRITICAL)",
+      "decision": "PRIORITY_CRITICAL",
+      "evidence_used": [
+        "Impact score of 88.2/100 classified as CRITICAL. Key factors: severity at 100/100, infrastructure proximity at 85/100, and secondary risk at 85/100. The cascading nature of 4 interconnected issue types over 2.9 days significantly elevates the overall impact."
+      ],
+      "confidence": 0.9,
+      "recommended_action": "Set SLA deadline according to CRITICAL tier"
+    },
+    {
+      "agent": "Response Agent",
+      "timestamp": "2026-10-05T12:54:42.847260+05:30",
+      "message": "Designed 3-step sequenced response plan across departments.",
+      "decision": "PLAN_GENERATED",
+      "evidence_used": [
+        "Topological sort of department execution dependencies"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Await authority officer approval before dispatching field teams"
+    },
+    {
+      "agent": "FILING_AGENT",
+      "decision": "Formal complaint filed as FILE-INC-2026-001 (SIMULATED)",
+      "evidence_used": [
+        "Incident: INC-2026-001",
+        "Reports: 7",
+        "Priority: CRITICAL"
+      ],
+      "confidence": 1.0,
+      "recommended_action": "Track resolution through SLA monitoring",
+      "timestamp": "2026-10-05T12:54:42.863385+05:30"
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as WATER_LEAKAGE, HIGH severity",
+      "evidence_used": [
+        "Image analysis: leak_01.jpg",
+        "Citizen report: CIV-2026-1001",
+        "Visual: Observed defect matching category: water leakage",
+        "Visual: Observed severity level assessed as high",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.91,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T13:06:39.871005+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 6 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.1190, 72.8471)",
+        "Cluster radius: 42.0m"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T13:06:39.891911+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "evidence_used": [
+        "Cluster size: 7 reports",
+        "Unique issue types: 4 (WATERLOGGING, POTHOLE, WATER_LEAKAGE, ROAD_DAMAGE)",
+        "Same-type reports: 3"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Create incident and proceed to root cause analysis",
+      "timestamp": "2026-10-05T13:06:39.926427+05:30"
+    },
+    {
+      "agent": "Root-Cause Agent",
+      "timestamp": "2026-10-05T13:06:50.900617+05:30",
+      "message": "Formed cascade hypothesis [deterministic_fallback]: Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> POTHOLE. The evidence suggests that WATER_LEAKAGE triggered a chain of downstream effects through Root cause, Prolonged water seepage weakens road sub-base and surface layers. This cascade pattern is consistent with 4 distinct issue types observed within a concentrated geographic area.",
+      "decision": "CASCADE_CHAIN_IDENTIFIED",
+      "evidence_used": [
+        "Tools used: query_dependency_graph, get_weather_forecast, get_historical_incidents",
+        "Fallback mode active. Evaluated 7 reports against dependency graph."
+      ],
+      "confidence": 0.58,
+      "recommended_action": "Sequence repairs starting at root node"
+    },
+    {
+      "agent": "Critic / Reflection Agent",
+      "timestamp": "2026-10-05T13:06:50.920834+05:30",
+      "message": "Evaluated hypothesis & plan. Verdict: APPROVED in 1 iteration(s).",
+      "decision": "CRITIC_APPROVED",
+      "evidence_used": [
+        "Issues flagged: 0",
+        "Checks passed: 6/6"
+      ],
+      "confidence": 0.58,
+      "recommended_action": "Approved for response dispatch"
+    },
+    {
+      "agent": "Civic Impact Agent",
+      "timestamp": "2026-10-05T13:06:50.939123+05:30",
+      "message": "Calculated civic threat score 88.2/100 (CRITICAL)",
+      "decision": "PRIORITY_CRITICAL",
+      "evidence_used": [
+        "Impact score of 88.2/100 classified as CRITICAL. Key factors: severity at 100/100, infrastructure proximity at 85/100, and secondary risk at 85/100. The cascading nature of 4 interconnected issue types over 2.9 days significantly elevates the overall impact."
+      ],
+      "confidence": 0.9,
+      "recommended_action": "Set SLA deadline according to CRITICAL tier"
+    },
+    {
+      "agent": "Response Agent",
+      "timestamp": "2026-10-05T13:06:50.957177+05:30",
+      "message": "Designed 3-step sequenced response plan across departments.",
+      "decision": "PLAN_GENERATED",
+      "evidence_used": [
+        "Topological sort of department execution dependencies"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Await authority officer approval before dispatching field teams"
+    },
+    {
+      "agent": "FILING_AGENT",
+      "decision": "Formal complaint filed as FILE-INC-2026-002 (SIMULATED)",
+      "evidence_used": [
+        "Incident: INC-2026-002",
+        "Reports: 7",
+        "Priority: CRITICAL"
+      ],
+      "confidence": 1.0,
+      "recommended_action": "Track resolution through SLA monitoring",
+      "timestamp": "2026-10-05T13:06:50.975663+05:30"
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as POTHOLE, MEDIUM severity",
+      "evidence_used": [
+        "Image analysis: report_3d79e276.png",
+        "Citizen report: CIV-2026-1051",
+        "Visual: depressed circular cavity in asphalt surface",
+        "Visual: exposed aggregate sub-base within road hole",
+        "Visual: cracked pavement edges bordering the cavity"
+      ],
+      "confidence": 0.88,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T13:07:04.281303+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 0 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.1190, 72.8470)",
+        "Cluster radius: 0m"
+      ],
+      "confidence": 0.5,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T13:07:04.297642+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "INDEPENDENT_COMPLAINTS",
+      "evidence_used": [
+        "Cluster size: 1 reports",
+        "Unique issue types: 1 (POTHOLE)",
+        "Same-type reports: 1"
+      ],
+      "confidence": 0.5,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T13:07:04.313880+05:30"
+    },
+    {
+      "timestamp": "2026-10-05T13:07:09+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.25,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:10+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.45,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:10+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.3,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:10+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: True)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.3,
+        "set_active": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:10+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_DELETED",
+      "provider": "groq",
+      "operator_action": "Deleted credentials for provider 'groq'. Auto-fallback triggered: True",
+      "details": {
+        "deleted_provider": "groq",
+        "auto_reset_to_mock": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:10+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "openai",
+      "operator_action": "Saved configuration for provider 'openai' (Model: gpt-4o-mini, Set Active: True)",
+      "details": {
+        "model": "gpt-4o-mini",
+        "temperature": 0.3,
+        "set_active": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:07:21+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "ACTIVE_PROVIDER_CHANGED",
+      "provider": "mock",
+      "operator_action": "Switched active LLM provider from 'openai' to 'mock'",
+      "details": {
+        "previous_provider": "openai",
+        "new_provider": "mock"
+      }
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as WATERLOGGING, MEDIUM severity",
+      "evidence_used": [
+        "Image analysis: waterlogging_02.jpg",
+        "Citizen report: CIV-2026-1008",
+        "Visual: Observed defect matching category: waterlogging",
+        "Visual: Observed severity level assessed as medium",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.85,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T13:13:04.649087+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 4 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.0721, 72.8561)",
+        "Cluster radius: 36.9m"
+      ],
+      "confidence": 0.9,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T13:13:04.674862+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "evidence_used": [
+        "Cluster size: 5 reports",
+        "Unique issue types: 3 (DRAIN_BLOCKAGE, WATERLOGGING, GARBAGE_OVERFLOW)",
+        "Same-type reports: 2"
+      ],
+      "confidence": 0.94,
+      "recommended_action": "Create incident and proceed to root cause analysis",
+      "timestamp": "2026-10-05T13:13:04.707706+05:30"
+    },
+    {
+      "agent": "Root-Cause Agent",
+      "timestamp": "2026-10-05T13:13:15.240214+05:30",
+      "message": "Formed cascade hypothesis [deterministic_fallback]: Root cause analysis identifies a cascading infrastructure failure: GARBAGE_OVERFLOW -> DRAIN_BLOCKAGE -> WATERLOGGING. The evidence suggests that GARBAGE_OVERFLOW triggered a chain of downstream effects through Root cause, Loose garbage enters and blocks nearby drain inlets. This cascade pattern is consistent with 3 distinct issue types observed within a concentrated geographic area.",
+      "decision": "CASCADE_CHAIN_IDENTIFIED",
+      "evidence_used": [
+        "Tools used: query_dependency_graph, get_weather_forecast, get_historical_incidents",
+        "Fallback mode active. Evaluated 5 reports against dependency graph."
+      ],
+      "confidence": 0.68,
+      "recommended_action": "Sequence repairs starting at root node"
+    },
+    {
+      "agent": "Critic / Reflection Agent",
+      "timestamp": "2026-10-05T13:13:15.262412+05:30",
+      "message": "Evaluated hypothesis & plan. Verdict: REVISED in 2 iteration(s).",
+      "decision": "CRITIC_REVISED",
+      "evidence_used": [
+        "Issues flagged: 1",
+        "Checks passed: 6/6"
+      ],
+      "confidence": 0.68,
+      "recommended_action": "Approved for response dispatch"
+    },
+    {
+      "agent": "Civic Impact Agent",
+      "timestamp": "2026-10-05T13:13:15.285963+05:30",
+      "message": "Calculated civic threat score 79.5/100 (HIGH)",
+      "decision": "PRIORITY_HIGH",
+      "evidence_used": [
+        "Impact score of 79.5/100 classified as HIGH. Key factors: severity at 80/100, infrastructure proximity at 85/100, and secondary risk at 80/100. The cascading nature of 3 interconnected issue types over 2.1 days significantly elevates the overall impact."
+      ],
+      "confidence": 0.9,
+      "recommended_action": "Set SLA deadline according to HIGH tier"
+    },
+    {
+      "agent": "Response Agent",
+      "timestamp": "2026-10-05T13:13:15.307517+05:30",
+      "message": "Designed 3-step sequenced response plan across departments.",
+      "decision": "PLAN_GENERATED",
+      "evidence_used": [
+        "Topological sort of department execution dependencies"
+      ],
+      "confidence": 0.95,
+      "recommended_action": "Await authority officer approval before dispatching field teams"
+    },
+    {
+      "agent": "FILING_AGENT",
+      "decision": "Formal complaint filed as FILE-INC-2026-003 (SIMULATED)",
+      "evidence_used": [
+        "Incident: INC-2026-003",
+        "Reports: 5",
+        "Priority: HIGH"
+      ],
+      "confidence": 1.0,
+      "recommended_action": "Track resolution through SLA monitoring",
+      "timestamp": "2026-10-05T13:13:15.329955+05:30"
+    },
+    {
+      "timestamp": "2026-10-05T13:13:36+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_PING_TEST",
+      "provider": "gemini",
+      "operator_action": "Executed diagnostic API ping test for provider 'gemini' (Result: PASS, Latency: 4602ms)",
+      "details": {
+        "latency_ms": 4602,
+        "model": "gemini-3-flash-preview",
+        "status": "success"
+      }
+    },
+    {
+      "timestamp": "2026-10-05T13:13:38+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "gemini",
+      "operator_action": "Saved configuration for provider 'gemini' (Model: gemini-3-flash-preview, Set Active: True)",
+      "details": {
+        "model": "gemini-3-flash-preview",
+        "temperature": 0.3,
+        "set_active": true
+      }
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as EXPOSED_WIRES, CRITICAL severity",
+      "evidence_used": [
+        "Image analysis: exposed_wire_01.jpg",
+        "Citizen report: CIV-2026-1012",
+        "Visual: Observed defect matching category: exposed wires",
+        "Visual: Observed severity level assessed as critical",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.94,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T13:14:00.975467+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 1 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.0761, 72.8781)",
+        "Cluster radius: 15.3m"
+      ],
+      "confidence": 0.6,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T13:14:07.763680+05:30"
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as EXPOSED_WIRES, CRITICAL severity",
+      "evidence_used": [
+        "Image analysis: exposed_wire_01.jpg",
+        "Citizen report: CIV-2026-1012",
+        "Visual: Observed defect matching category: exposed wires",
+        "Visual: Observed severity level assessed as critical",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.94,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T13:14:14.896041+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 1 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.0761, 72.8781)",
+        "Cluster radius: 15.3m"
+      ],
+      "confidence": 0.6,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T13:14:16.040605+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "DUPLICATE_REPORTS",
+      "evidence_used": [
+        "Cluster size: 2 reports",
+        "Unique issue types: 1 (EXPOSED_WIRES)",
+        "Same-type reports: 2"
+      ],
+      "confidence": 0.7999999999999999,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T13:14:16.808714+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "DUPLICATE_REPORTS",
+      "evidence_used": [
+        "Cluster size: 2 reports",
+        "Unique issue types: 1 (EXPOSED_WIRES)",
+        "Same-type reports: 2"
+      ],
+      "confidence": 0.7999999999999999,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T13:14:18.569658+05:30"
+    },
+    {
+      "timestamp": "2026-10-05T19:06:21+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_PING_TEST",
+      "provider": "gemini",
+      "operator_action": "Executed diagnostic API ping test for provider 'gemini' (Result: PASS, Latency: 19453ms)",
+      "details": {
+        "latency_ms": 19453,
+        "model": "gemini-3.5-flash",
+        "status": "success"
+      }
+    },
+    {
+      "agent": "PERCEPTION_AGENT",
+      "decision": "Classified as POTHOLE, MEDIUM severity",
+      "evidence_used": [
+        "Image analysis: pothole_02.jpg",
+        "Citizen report: CIV-2026-1014",
+        "Visual: Observed defect matching category: pothole",
+        "Visual: Observed severity level assessed as medium",
+        "Visual: Visual validation matches known demographic seeds"
+      ],
+      "confidence": 0.87,
+      "recommended_action": "Proceed to clustering for related reports in the area",
+      "timestamp": "2026-10-05T19:11:10.326391+05:30"
+    },
+    {
+      "agent": "CLUSTERING_AGENT",
+      "decision": "Found 1 related reports in cluster",
+      "evidence_used": [
+        "Search radius: 180.0m",
+        "Time window: 7 days",
+        "Center: (19.0540, 72.8401)",
+        "Cluster radius: 7.7m"
+      ],
+      "confidence": 0.6,
+      "recommended_action": "Proceed to incident detection",
+      "timestamp": "2026-10-05T19:11:32.208511+05:30"
+    },
+    {
+      "agent": "INCIDENT_DETECTION_AGENT",
+      "decision": "DUPLICATE_REPORTS",
+      "evidence_used": [
+        "Cluster size: 2 reports",
+        "Unique issue types: 1 (POTHOLE)",
+        "Same-type reports: 2"
+      ],
+      "confidence": 0.7999999999999999,
+      "recommended_action": "File as independent complaint",
+      "timestamp": "2026-10-05T19:12:16.030838+05:30"
+    },
+    {
+      "timestamp": "2026-10-05T19:41:00+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.25,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:00+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.45,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:00+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: False)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.3,
+        "set_active": false
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:00+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "groq",
+      "operator_action": "Saved configuration for provider 'groq' (Model: llama-3.3-70b-versatile, Set Active: True)",
+      "details": {
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.3,
+        "set_active": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:01+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_DELETED",
+      "provider": "groq",
+      "operator_action": "Deleted credentials for provider 'groq'. Auto-fallback triggered: True",
+      "details": {
+        "deleted_provider": "groq",
+        "auto_reset_to_mock": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:01+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_SAVED",
+      "provider": "openai",
+      "operator_action": "Saved configuration for provider 'openai' (Model: gpt-4o-mini, Set Active: True)",
+      "details": {
+        "model": "gpt-4o-mini",
+        "temperature": 0.3,
+        "set_active": true
+      }
+    },
+    {
+      "timestamp": "2026-10-05T19:41:32+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "ACTIVE_PROVIDER_CHANGED",
+      "provider": "mock",
+      "operator_action": "Switched active LLM provider from 'openai' to 'mock'",
+      "details": {
+        "previous_provider": "openai",
+        "new_provider": "mock"
+      }
+    },
+    {
+      "timestamp": "2026-10-15T09:33:05+05:30",
+      "log_type": "config_audit",
+      "agent": "SYSTEM_CONFIG_AUDIT",
+      "event_type": "PROVIDER_PING_TEST",
+      "provider": "gemini",
+      "operator_action": "Executed diagnostic API ping test for provider 'gemini' (Result: PASS, Latency: 13493ms)",
+      "details": {
+        "latency_ms": 13493,
+        "model": "gemini-3-flash-preview",
+        "status": "success"
+      }
+    }
+  ],
+  "total": 57
+}

@@ -1,0 +1,121 @@
+{
+  "groq": {
+    "name": "Groq Cloud",
+    "tag": "Ultra Fast LPU",
+    "description": "High-throughput inference with Llama 3.3 and DeepSeek R1 models.",
+    "tool_support": "TOOL_CALLING_SUPPORTED",
+    "tool_badge": "✓ Tool Calling",
+    "supports_vision": false,
+    "supports_tools": true,
+    "default_model": "llama-3.3-70b-versatile",
+    "models": [
+      "llama-3.3-70b-versatile",
+      "llama-3.1-8b-instant",
+      "mixtral-8x7b-32768",
+      "deepseek-r1-distill-llama-70b"
+    ],
+    "allows_custom_model": false
+  },
+  "openai": {
+    "name": "OpenAI (ChatGPT)",
+    "tag": "Industry Benchmark",
+    "description": "GPT-4o multimodal models supporting structured outputs & function calling.",
+    "tool_support": "TOOL_CALLING_SUPPORTED",
+    "tool_badge": "✓ Tool Calling",
+    "supports_vision": true,
+    "supports_tools": true,
+    "default_model": "gpt-4o-mini",
+    "models": [
+      "gpt-4o-mini",
+      "gpt-4o",
+      "o3-mini",
+      "o1"
+    ],
+    "allows_custom_model": false
+  },
+  "claude": {
+    "name": "Anthropic Claude",
+    "tag": "Advanced Reasoning",
+    "description": "Multi-turn tool-calling agentic loop with Claude Sonnet & Opus.",
+    "tool_support": "TOOL_CALLING_SUPPORTED",
+    "tool_badge": "✓ Tool Calling",
+    "supports_vision": true,
+    "supports_tools": true,
+    "default_model": "claude-3-5-sonnet-20241022",
+    "models": [
+      "claude-3-5-sonnet-20241022",
+      "claude-3-7-sonnet-20250219",
+      "claude-3-5-haiku-20241022",
+      "claude-3-opus-20240229"
+    ],
+    "allows_custom_model": false
+  },
+  "gemini": {
+    "name": "Google Gemini",
+    "tag": "Multimodal Flash",
+    "description": "Low-latency Gemini Flash and Pro models with vision and tool calling.",
+    "tool_support": "TOOL_CALLING_SUPPORTED",
+    "tool_badge": "✓ Tool Calling",
+    "supports_vision": true,
+    "supports_tools": true,
+    "default_model": "gemini-2.0-flash",
+    "models": [
+      "gemini-2.0-flash",
+      "gemini-2.5-flash",
+      "gemini-2.5-pro",
+      "gemini-1.5-flash",
+      "gemini-1.5-pro"
+    ],
+    "allows_custom_model": false
+  },
+  "huggingface": {
+    "name": "Hugging Face",
+    "tag": "Open Weights Router",
+    "description": "Inference API routing to open-weights models.",
+    "tool_support": "LIMITED_TOOL_SUPPORT",
+    "tool_badge": "⚠️ Limited Tool Support",
+    "supports_vision": false,
+    "supports_tools": false,
+    "default_model": "meta-llama/Llama-3.3-70B-Instruct",
+    "models": [],
+    "allows_custom_model": true
+  },
+  "openrouter": {
+    "name": "OpenRouter",
+    "tag": "Multi-Model Router",
+    "description": "Unified API access across hundreds of hosted LLM models.",
+    "tool_support": "LIMITED_TOOL_SUPPORT",
+    "tool_badge": "⚠️ Limited Tool Support",
+    "supports_vision": true,
+    "supports_tools": true,
+    "default_model": "anthropic/claude-3.5-sonnet",
+    "models": [],
+    "allows_custom_model": true
+  },
+  "ollama": {
+    "name": "Ollama / Local Custom",
+    "tag": "Self-Hosted Local",
+    "description": "Local inference running via Ollama or custom OpenAI-compatible host.",
+    "tool_support": "LIMITED_TOOL_SUPPORT",
+    "tool_badge": "⚠️ Limited Tool Support",
+    "supports_vision": false,
+    "supports_tools": false,
+    "default_model": "llama3.2",
+    "models": [],
+    "allows_custom_model": true
+  },
+  "mock": {
+    "name": "Deterministic Simulation",
+    "tag": "Zero Key / Fallback",
+    "description": "Offline deterministic reasoning engines with keyless tool enrichment.",
+    "tool_support": "NO_TOOL_SUPPORT",
+    "tool_badge": "🛡️ Deterministic",
+    "supports_vision": false,
+    "supports_tools": false,
+    "default_model": "simulation-mode",
+    "models": [
+      "simulation-mode"
+    ],
+    "allows_custom_model": false
+  }
+}

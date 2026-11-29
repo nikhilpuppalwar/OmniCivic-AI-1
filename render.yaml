@@ -1,0 +1,53 @@
+services:
+  - type: web
+    name: omnicivic-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: APP_ENV
+        value: production
+      - key: AUTH_MODE
+        value: enforced
+      - key: ENABLE_DEV_ENDPOINTS
+        value: "false"
+      - key: LEGACY_OPERATOR_TOKEN_ENABLED
+        value: "false"
+      - key: SEED_ON_STARTUP
+        value: "true"
+      - key: DEMO_ACCOUNTS_ENABLED
+        value: "true"
+      - key: ACCESS_TOKEN_MINUTES
+        value: "60"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: LLM_ENCRYPTION_KEY
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: omnicivic
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: ALLOWED_ORIGIN_REGEX
+        sync: false
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: WISPR_API_KEY
+        sync: false
+      - key: WISPR_API_BASE
+        value: https://platform-api.wisprflow.ai/api/v1/dash
+      - key: STT_ENGINE_ORDER
+        value: wispr,browser,text
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false

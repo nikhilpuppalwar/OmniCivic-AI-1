@@ -1,0 +1,1534 @@
+{
+  "incidents": [
+    {
+      "incident_id": "INC-2026-001",
+      "status": "UNDER_REVIEW",
+      "classification": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "created_at": "2026-10-05T12:54:39.096440+05:30",
+      "updated_at": "2026-10-05T12:54:39.096455+05:30",
+      "connected_reports": [
+        "CIV-2026-1001",
+        "CIV-2026-1004",
+        "CIV-2026-1040",
+        "CIV-2026-1002",
+        "CIV-2026-1003",
+        "CIV-2026-1005",
+        "CIV-2026-1006"
+      ],
+      "cluster": {
+        "radius_m": 42.0,
+        "time_window_days": 7,
+        "center_lat": 19.119,
+        "center_lon": 72.84705714285714,
+        "report_count": 7
+      },
+      "perception_results": [
+        {
+          "report_id": "CIV-2026-1001",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "HIGH",
+          "confidence": 0.91,
+          "evidence_text": "Visible water accumulation on road surface indicating underground pipe rupture. Continuous water flow pattern suggests pressurized supply line breach. Road surface appears saturated with mineral staining consistent with prolonged water exposure.",
+          "image_filename": "leak_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1004",
+          "issue_type": "WATERLOGGING",
+          "severity": "HIGH",
+          "confidence": 0.9,
+          "evidence_text": "Significant standing water on road surface, approximately ankle-deep. Visible debris floating. No drainage visible. Road damage and potholes acting as water retention basins.",
+          "image_filename": "waterlogging_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: waterlogging",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1040",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "CRITICAL",
+          "confidence": 0.94,
+          "evidence_text": "High-pressure water burst from underground main. Significant volume of water flowing onto road. Geyser-like eruption indicates major supply line failure requiring emergency response.",
+          "image_filename": "leak_05.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as critical",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1002",
+          "issue_type": "ROAD_DAMAGE",
+          "severity": "HIGH",
+          "confidence": 0.89,
+          "evidence_text": "Extensive surface cracking with visible sub-base erosion. Crack pattern consistent with water-induced base failure. Road surface depression indicates undermining by subsurface water flow.",
+          "image_filename": "road_damage_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: road damage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1003",
+          "issue_type": "POTHOLE",
+          "severity": "HIGH",
+          "confidence": 0.93,
+          "evidence_text": "Deep pothole approximately 60cm diameter and 30cm depth. Filled with standing muddy water. Edges showing further erosion. Located in active traffic lane with no warning markers.",
+          "image_filename": "pothole_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: pothole",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1005",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "HIGH",
+          "confidence": 0.88,
+          "evidence_text": "Active water seepage from road surface crack. Flow rate and clarity suggest potable water supply line damage. Wet zone extends approximately 5 meters from source point.",
+          "image_filename": "leak_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1006",
+          "issue_type": "ROAD_DAMAGE",
+          "severity": "MEDIUM",
+          "confidence": 0.85,
+          "evidence_text": "Surface-level cracking and bitumen peeling on service road. Early-stage deterioration with multiple longitudinal cracks. No base failure visible yet.",
+          "image_filename": "road_damage_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: road damage",
+            "Observed severity level assessed as medium",
+            "Visual validation matches known demographic seeds"
+          ]
+        }
+      ],
+      "root_cause": {
+        "hypothesis": "Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> POTHOLE. The evidence suggests that WATER_LEAKAGE triggered a chain of downstream effects through Root cause, Prolonged water seepage weakens road sub-base and surface layers. This cascade pattern is consistent with 4 distinct issue types observed within a concentrated geographic area.",
+        "confidence": 0.58,
+        "chain": [
+          "WATER_LEAKAGE",
+          "ROAD_DAMAGE",
+          "POTHOLE"
+        ],
+        "disclaimer": "AI-generated civic incident hypothesis. Physical inspection recommended.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "find_nearby_sensitive_sites",
+          "get_historical_incidents"
+        ],
+        "reasoning_notes": "Fallback mode active. Evaluated 7 reports against dependency graph.",
+        "nearby_sites": [
+          {
+            "id": "12350609084",
+            "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+            "type": "clinic",
+            "latitude": 19.1183809,
+            "longitude": 72.8458359,
+            "distance_m": 140.3
+          },
+          {
+            "id": "353191630",
+            "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+            "type": "clinic",
+            "latitude": 19.1183563,
+            "longitude": 72.8458471,
+            "distance_m": 140.7
+          },
+          {
+            "id": "11275619443",
+            "name": "Anuvansh Fertility & Women's Clinic",
+            "type": "clinic",
+            "latitude": 19.1179194,
+            "longitude": 72.8460756,
+            "distance_m": 154.5
+          },
+          {
+            "id": "11698463569",
+            "name": "Aakash Institute",
+            "type": "prep_school",
+            "latitude": 19.1194001,
+            "longitude": 72.8455521,
+            "distance_m": 158.5
+          },
+          {
+            "id": "7049613221",
+            "name": "Saheli Clinic",
+            "type": "clinic",
+            "latitude": 19.1200089,
+            "longitude": 72.8485844,
+            "distance_m": 200.7
+          },
+          {
+            "id": "7068429399",
+            "name": "Bses Mg Hospital (Managed By)Brahma Kumari Global Hospital and Res Center",
+            "type": "hospital",
+            "latitude": 19.119331,
+            "longitude": 72.845019,
+            "distance_m": 211.4
+          },
+          {
+            "id": "11698432789",
+            "name": "IItian's PACE - Andheri",
+            "type": "school",
+            "latitude": 19.1203044,
+            "longitude": 72.8454164,
+            "distance_m": 220.7
+          },
+          {
+            "id": "4571165089",
+            "name": "Clinic",
+            "type": "clinic",
+            "latitude": 19.120518,
+            "longitude": 72.8456246,
+            "distance_m": 222.2
+          },
+          {
+            "id": "8261417275",
+            "name": "DR. ANUJ SINGH'S HIP & KNEE CENTRE",
+            "type": "clinic",
+            "latitude": 19.1188092,
+            "longitude": 72.8492685,
+            "distance_m": 239.3
+          },
+          {
+            "id": "7050518138",
+            "name": "Vishal X-Ray Clinic",
+            "type": "clinic",
+            "latitude": 19.1208566,
+            "longitude": 72.8457941,
+            "distance_m": 242.2
+          }
+        ]
+      },
+      "impact_score": {
+        "score": 88.2,
+        "priority": "CRITICAL",
+        "breakdown": {
+          "severity_score": 100,
+          "infrastructure_proximity": 85,
+          "people_affected": 90,
+          "duration": 50,
+          "repeat_reports": 100,
+          "secondary_risk": 85
+        },
+        "explanation": "Impact score of 88.2/100 classified as CRITICAL. Key factors: severity at 100/100, infrastructure proximity at 85/100, and secondary risk at 85/100. The cascading nature of 4 interconnected issue types over 2.9 days significantly elevates the overall impact.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "find_nearby_sensitive_sites",
+          "get_historical_incidents"
+        ]
+      },
+      "response_plan": {
+        "steps": [
+          {
+            "step_number": 1,
+            "department": "WATER_BOARD",
+            "department_name": "Municipal Water Supply & Sewerage Board",
+            "action": "Address WATER_LEAKAGE, WATERLOGGING issues",
+            "reason": "Water supply fixes are typically root-cause and should go first",
+            "estimated_hours": 12,
+            "depends_on": [],
+            "resources": [
+              "Pipe repair crews",
+              "Emergency water tankers",
+              "Pumping equipment",
+              "Leak detection units"
+            ],
+            "issues": [
+              "WATER_LEAKAGE",
+              "WATERLOGGING"
+            ]
+          },
+          {
+            "step_number": 2,
+            "department": "STORM_WATER_DRAINAGE",
+            "department_name": "Storm Water Drainage Department",
+            "action": "Address WATERLOGGING issues",
+            "reason": "Clear garbage blocking drains before drain repair",
+            "estimated_hours": 8,
+            "depends_on": [],
+            "resources": [
+              "Drain cleaning machines",
+              "Dewatering pumps",
+              "CCTV drain inspection units",
+              "Emergency response teams"
+            ],
+            "issues": [
+              "WATERLOGGING"
+            ]
+          },
+          {
+            "step_number": 3,
+            "department": "ROADS_DEPT",
+            "department_name": "Roads & Infrastructure Department",
+            "action": "Address ROAD_DAMAGE, POTHOLE issues",
+            "reason": "Road repairs are wasted if underlying water/drainage issues persist",
+            "estimated_hours": 24,
+            "depends_on": [
+              "WATER_BOARD",
+              "STORM_WATER_DRAINAGE"
+            ],
+            "resources": [
+              "Asphalt paving crews",
+              "Road repair machinery",
+              "Traffic management units",
+              "Barricades and signage"
+            ],
+            "issues": [
+              "ROAD_DAMAGE",
+              "POTHOLE"
+            ]
+          }
+        ],
+        "rationale": "Fallback mode active. Evaluated 7 reports against dependency graph.",
+        "approved": false,
+        "approved_by": "",
+        "approved_at": ""
+      },
+      "resolution": {},
+      "sla": {
+        "deadline": "2026-10-06T00:54:42.883879+05:30",
+        "reminders_sent": 0,
+        "escalated": false,
+        "escalation_reason": "",
+        "original_deadline": "2026-10-06T00:54:42.883879+05:30"
+      },
+      "agent_log": [],
+      "plan": {
+        "steps": [
+          {
+            "step_id": 1,
+            "goal": "Query civic infrastructure dependency graph",
+            "reason": "Map potential cascading failures across municipal utility layers.",
+            "tool_suggested": "query_dependency_graph",
+            "status": "completed",
+            "outcome": "Identified typical causal links."
+          },
+          {
+            "step_id": 2,
+            "goal": "Check 48-hour precipitation forecast",
+            "reason": "Heavy rainfall can severely exacerbate drainage backflow and structural washouts.",
+            "tool_suggested": "get_weather_forecast",
+            "status": "completed",
+            "outcome": "Evaluated precipitation probability and rain intensity."
+          },
+          {
+            "step_id": 3,
+            "goal": "Scan radius for schools, hospitals, and child care facilities",
+            "reason": "Civic impact priority escalates when sensitive populations are within the hazard radius.",
+            "tool_suggested": "find_nearby_sensitive_sites",
+            "status": "completed",
+            "outcome": "Sensitive site proximity evaluated."
+          },
+          {
+            "step_id": 4,
+            "goal": "Search episodic incident memory for historical repair outcomes",
+            "reason": "Check if this location suffered prior reopened repairs or required specific contractor techniques.",
+            "tool_suggested": "search_incident_memory",
+            "status": "completed",
+            "outcome": "Queried historical episodic database."
+          },
+          {
+            "step_id": 5,
+            "goal": "Emergency perimeter & school buffer verification (Dr Jignesh Manshibhai Gala Eye Clinic, 140.3m)",
+            "reason": "Discovered high-risk facility within 140.3m. Operator must enforce pedestrian buffer.",
+            "tool_suggested": "none",
+            "status": "pending",
+            "outcome": "Buffer requirement established for Dr Jignesh Manshibhai Gala Eye Clinic."
+          },
+          {
+            "step_id": 6,
+            "goal": "Synthesize prioritized multi-department dispatch plan",
+            "reason": "Coordinate sequential agency response respecting underground-to-surface utility precedence.",
+            "tool_suggested": "none",
+            "status": "pending",
+            "outcome": ""
+          }
+        ],
+        "revisions": 1,
+        "rationale": "Formulated 5-step dynamic plan for 7-report cluster (hazard level: STANDARD)."
+      },
+      "memory_used": [
+        {
+          "incident_id": "INC-2025-102",
+          "ward": "Ward 7 - Andheri East",
+          "distance_m": 2453.5,
+          "chain": [
+            "WATER_LEAKAGE",
+            "ROAD_DAMAGE",
+            "POTHOLE"
+          ],
+          "outcome": "resolved",
+          "lesson": "Water main valve closure requires coordinated traffic police notification during peak morning school hours.",
+          "operator_edits": "Added traffic diversion plan due to school bus route",
+          "similarity": 0.45,
+          "influence": "Prior incident in ward was CRITICAL. Elevated risk factor recommended."
+        }
+      ],
+      "review_flags": [
+        {
+          "reason": "Low confidence hypothesis (0.58 < 0.60)",
+          "raised_by": "ROOT_CAUSE_AGENT",
+          "urgency": "MEDIUM",
+          "timestamp": "2026-10-05T12:54:42.792684+05:30"
+        },
+        {
+          "reason": "High civic priority within radius of Dr Jignesh Manshibhai Gala Eye Clinic",
+          "raised_by": "CALIBRATED_AUTONOMY_POLICY",
+          "urgency": "HIGH",
+          "timestamp": "2026-10-05T12:54:42.792695+05:30"
+        }
+      ],
+      "stage_status": {},
+      "reasoning_mode": "deterministic_fallback",
+      "tools_used": [
+        "query_dependency_graph",
+        "get_weather_forecast",
+        "find_nearby_sensitive_sites",
+        "get_historical_incidents"
+      ],
+      "tool_traces": [
+        {
+          "tool_name": "get_weather_forecast",
+          "result": {
+            "available": true,
+            "rain_risk_pct": 0,
+            "max_precipitation_mm": 0.0,
+            "heavy_rain_expected": false,
+            "forecast_hours_checked": 24,
+            "summary": "Next 24h max rain risk: 0% (0.0mm)"
+          }
+        },
+        {
+          "tool_name": "find_nearby_sensitive_sites",
+          "result": {
+            "available": true,
+            "sites": [
+              {
+                "id": "12350609084",
+                "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+                "type": "clinic",
+                "latitude": 19.1183809,
+                "longitude": 72.8458359,
+                "distance_m": 140.3
+              },
+              {
+                "id": "353191630",
+                "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+                "type": "clinic",
+                "latitude": 19.1183563,
+                "longitude": 72.8458471,
+                "distance_m": 140.7
+              },
+              {
+                "id": "11275619443",
+                "name": "Anuvansh Fertility & Women's Clinic",
+                "type": "clinic",
+                "latitude": 19.1179194,
+                "longitude": 72.8460756,
+                "distance_m": 154.5
+              },
+              {
+                "id": "11698463569",
+                "name": "Aakash Institute",
+                "type": "prep_school",
+                "latitude": 19.1194001,
+                "longitude": 72.8455521,
+                "distance_m": 158.5
+              },
+              {
+                "id": "7049613221",
+                "name": "Saheli Clinic",
+                "type": "clinic",
+                "latitude": 19.1200089,
+                "longitude": 72.8485844,
+                "distance_m": 200.7
+              },
+              {
+                "id": "7068429399",
+                "name": "Bses Mg Hospital (Managed By)Brahma Kumari Global Hospital and Res Center",
+                "type": "hospital",
+                "latitude": 19.119331,
+                "longitude": 72.845019,
+                "distance_m": 211.4
+              },
+              {
+                "id": "11698432789",
+                "name": "IItian's PACE - Andheri",
+                "type": "school",
+                "latitude": 19.1203044,
+                "longitude": 72.8454164,
+                "distance_m": 220.7
+              },
+              {
+                "id": "4571165089",
+                "name": "Clinic",
+                "type": "clinic",
+                "latitude": 19.120518,
+                "longitude": 72.8456246,
+                "distance_m": 222.2
+              },
+              {
+                "id": "8261417275",
+                "name": "DR. ANUJ SINGH'S HIP & KNEE CENTRE",
+                "type": "clinic",
+                "latitude": 19.1188092,
+                "longitude": 72.8492685,
+                "distance_m": 239.3
+              },
+              {
+                "id": "7050518138",
+                "name": "Vishal X-Ray Clinic",
+                "type": "clinic",
+                "latitude": 19.1208566,
+                "longitude": 72.8457941,
+                "distance_m": 242.2
+              }
+            ],
+            "total_found": 10,
+            "closest_site": {
+              "id": "12350609084",
+              "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+              "type": "clinic",
+              "latitude": 19.1183809,
+              "longitude": 72.8458359,
+              "distance_m": 140.3
+            },
+            "summary": "Found 10 sensitive site(s) within 250m"
+          }
+        },
+        {
+          "tool_name": "get_historical_incidents",
+          "result": {
+            "available": true,
+            "prior_incidents": [],
+            "total_nearby": 0,
+            "has_repeats": false,
+            "summary": "Found 0 prior incident(s) within 180m"
+          }
+        }
+      ],
+      "agent_trace": [
+        {
+          "step": 1,
+          "type": "plan",
+          "agent": "Planner Agent",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Formulated 6-step plan (1 revisions)",
+          "rationale_summary": "Formulated 5-step dynamic plan for 7-report cluster (hazard level: STANDARD).",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.792652+05:30"
+        },
+        {
+          "step": 2,
+          "type": "handoff",
+          "agent": "REASONING_AGENT",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Handoff to PLANNER_AGENT",
+          "rationale_summary": "Replanned: Added pedestrian safety step due to sensitive facility 'Dr Jignesh Manshibhai Gala Eye Clinic' at 140.3m.",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.792666+05:30"
+        },
+        {
+          "step": 3,
+          "type": "model_call",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Offline deterministic fallback engine active",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.791849+05:30"
+        },
+        {
+          "step": 4,
+          "type": "tool_call",
+          "tool_name": "query_dependency_graph",
+          "arguments": {
+            "issue_types": [
+              "WATER_LEAKAGE",
+              "WATERLOGGING",
+              "ROAD_DAMAGE",
+              "POTHOLE"
+            ]
+          },
+          "result_summary": "Queried dependency graph for 4 issue types",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.791849+05:30"
+        },
+        {
+          "step": 5,
+          "type": "tool_result",
+          "tool_name": "query_dependency_graph",
+          "arguments": null,
+          "result_summary": "Identified cascade chain: ['WATER_LEAKAGE', 'ROAD_DAMAGE', 'POTHOLE']",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.791849+05:30"
+        },
+        {
+          "step": 6,
+          "type": "tool_result",
+          "tool_name": "find_nearby_sensitive_sites",
+          "arguments": null,
+          "result_summary": "Found 10 sensitive site(s)",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.791849+05:30"
+        },
+        {
+          "step": 7,
+          "type": "final",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Deterministic hypothesis: Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> P",
+          "latency_ms": 0.0,
+          "error": null,
+          "timestamp": "2026-10-05T12:54:42.791849+05:30"
+        }
+      ],
+      "reflection": {
+        "verdict": "approved",
+        "iterations": 1,
+        "issues": [],
+        "checks": [
+          {
+            "name": "causal_graph_alignment",
+            "passed": true,
+            "detail": "All links valid in civic dependency graph."
+          },
+          {
+            "name": "grounded_evidence",
+            "passed": true,
+            "detail": "Evidence items grounded in reported symptoms or sensor inputs."
+          },
+          {
+            "name": "confidence_consistency",
+            "passed": true,
+            "detail": "Confidence (0.58) is consistent with evidence breadth."
+          },
+          {
+            "name": "impact_formula_and_priority",
+            "passed": true,
+            "detail": "Impact score matches breakdown formula and priority tier thresholds."
+          },
+          {
+            "name": "sensitive_sites_proximity",
+            "passed": true,
+            "detail": "Proximity risk correctly reflects local sensitive facilities."
+          },
+          {
+            "name": "topological_department_order",
+            "passed": true,
+            "detail": "Response plan respects departmental topological execution order."
+          }
+        ]
+      },
+      "nearby_sites": [
+        {
+          "id": "12350609084",
+          "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+          "type": "clinic",
+          "latitude": 19.1183809,
+          "longitude": 72.8458359,
+          "distance_m": 140.3
+        },
+        {
+          "id": "353191630",
+          "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+          "type": "clinic",
+          "latitude": 19.1183563,
+          "longitude": 72.8458471,
+          "distance_m": 140.7
+        },
+        {
+          "id": "11275619443",
+          "name": "Anuvansh Fertility & Women's Clinic",
+          "type": "clinic",
+          "latitude": 19.1179194,
+          "longitude": 72.8460756,
+          "distance_m": 154.5
+        },
+        {
+          "id": "11698463569",
+          "name": "Aakash Institute",
+          "type": "prep_school",
+          "latitude": 19.1194001,
+          "longitude": 72.8455521,
+          "distance_m": 158.5
+        },
+        {
+          "id": "7049613221",
+          "name": "Saheli Clinic",
+          "type": "clinic",
+          "latitude": 19.1200089,
+          "longitude": 72.8485844,
+          "distance_m": 200.7
+        },
+        {
+          "id": "7068429399",
+          "name": "Bses Mg Hospital (Managed By)Brahma Kumari Global Hospital and Res Center",
+          "type": "hospital",
+          "latitude": 19.119331,
+          "longitude": 72.845019,
+          "distance_m": 211.4
+        },
+        {
+          "id": "11698432789",
+          "name": "IItian's PACE - Andheri",
+          "type": "school",
+          "latitude": 19.1203044,
+          "longitude": 72.8454164,
+          "distance_m": 220.7
+        },
+        {
+          "id": "4571165089",
+          "name": "Clinic",
+          "type": "clinic",
+          "latitude": 19.120518,
+          "longitude": 72.8456246,
+          "distance_m": 222.2
+        },
+        {
+          "id": "8261417275",
+          "name": "DR. ANUJ SINGH'S HIP & KNEE CENTRE",
+          "type": "clinic",
+          "latitude": 19.1188092,
+          "longitude": 72.8492685,
+          "distance_m": 239.3
+        },
+        {
+          "id": "7050518138",
+          "name": "Vishal X-Ray Clinic",
+          "type": "clinic",
+          "latitude": 19.1208566,
+          "longitude": 72.8457941,
+          "distance_m": 242.2
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-2026-002",
+      "status": "UNDER_REVIEW",
+      "classification": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "created_at": "2026-10-05T13:06:39.966422+05:30",
+      "updated_at": "2026-10-05T13:06:39.966458+05:30",
+      "connected_reports": [
+        "CIV-2026-1001",
+        "CIV-2026-1004",
+        "CIV-2026-1040",
+        "CIV-2026-1002",
+        "CIV-2026-1003",
+        "CIV-2026-1005",
+        "CIV-2026-1006"
+      ],
+      "cluster": {
+        "radius_m": 42.0,
+        "time_window_days": 7,
+        "center_lat": 19.119,
+        "center_lon": 72.84705714285714,
+        "report_count": 7
+      },
+      "perception_results": [
+        {
+          "report_id": "CIV-2026-1001",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "HIGH",
+          "confidence": 0.91,
+          "evidence_text": "Visible water accumulation on road surface indicating underground pipe rupture. Continuous water flow pattern suggests pressurized supply line breach. Road surface appears saturated with mineral staining consistent with prolonged water exposure.",
+          "image_filename": "leak_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1004",
+          "issue_type": "WATERLOGGING",
+          "severity": "HIGH",
+          "confidence": 0.9,
+          "evidence_text": "Significant standing water on road surface, approximately ankle-deep. Visible debris floating. No drainage visible. Road damage and potholes acting as water retention basins.",
+          "image_filename": "waterlogging_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: waterlogging",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1040",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "CRITICAL",
+          "confidence": 0.94,
+          "evidence_text": "High-pressure water burst from underground main. Significant volume of water flowing onto road. Geyser-like eruption indicates major supply line failure requiring emergency response.",
+          "image_filename": "leak_05.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as critical",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1002",
+          "issue_type": "ROAD_DAMAGE",
+          "severity": "HIGH",
+          "confidence": 0.89,
+          "evidence_text": "Extensive surface cracking with visible sub-base erosion. Crack pattern consistent with water-induced base failure. Road surface depression indicates undermining by subsurface water flow.",
+          "image_filename": "road_damage_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: road damage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1003",
+          "issue_type": "POTHOLE",
+          "severity": "HIGH",
+          "confidence": 0.93,
+          "evidence_text": "Deep pothole approximately 60cm diameter and 30cm depth. Filled with standing muddy water. Edges showing further erosion. Located in active traffic lane with no warning markers.",
+          "image_filename": "pothole_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: pothole",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1005",
+          "issue_type": "WATER_LEAKAGE",
+          "severity": "HIGH",
+          "confidence": 0.88,
+          "evidence_text": "Active water seepage from road surface crack. Flow rate and clarity suggest potable water supply line damage. Wet zone extends approximately 5 meters from source point.",
+          "image_filename": "leak_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: water leakage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1006",
+          "issue_type": "ROAD_DAMAGE",
+          "severity": "MEDIUM",
+          "confidence": 0.85,
+          "evidence_text": "Surface-level cracking and bitumen peeling on service road. Early-stage deterioration with multiple longitudinal cracks. No base failure visible yet.",
+          "image_filename": "road_damage_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: road damage",
+            "Observed severity level assessed as medium",
+            "Visual validation matches known demographic seeds"
+          ]
+        }
+      ],
+      "root_cause": {
+        "hypothesis": "Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> POTHOLE. The evidence suggests that WATER_LEAKAGE triggered a chain of downstream effects through Root cause, Prolonged water seepage weakens road sub-base and surface layers. This cascade pattern is consistent with 4 distinct issue types observed within a concentrated geographic area.",
+        "confidence": 0.58,
+        "chain": [
+          "WATER_LEAKAGE",
+          "ROAD_DAMAGE",
+          "POTHOLE"
+        ],
+        "disclaimer": "AI-generated civic incident hypothesis. Physical inspection recommended.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "get_historical_incidents"
+        ],
+        "reasoning_notes": "Fallback mode active. Evaluated 7 reports against dependency graph.",
+        "nearby_sites": []
+      },
+      "impact_score": {
+        "score": 88.2,
+        "priority": "CRITICAL",
+        "breakdown": {
+          "severity_score": 100,
+          "infrastructure_proximity": 85,
+          "people_affected": 90,
+          "duration": 50,
+          "repeat_reports": 100,
+          "secondary_risk": 85
+        },
+        "explanation": "Impact score of 88.2/100 classified as CRITICAL. Key factors: severity at 100/100, infrastructure proximity at 85/100, and secondary risk at 85/100. The cascading nature of 4 interconnected issue types over 2.9 days significantly elevates the overall impact.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "get_historical_incidents"
+        ]
+      },
+      "response_plan": {
+        "steps": [
+          {
+            "step_number": 1,
+            "department": "WATER_BOARD",
+            "department_name": "Municipal Water Supply & Sewerage Board",
+            "action": "Address WATER_LEAKAGE, WATERLOGGING issues",
+            "reason": "Water supply fixes are typically root-cause and should go first",
+            "estimated_hours": 12,
+            "depends_on": [],
+            "resources": [
+              "Pipe repair crews",
+              "Emergency water tankers",
+              "Pumping equipment",
+              "Leak detection units"
+            ],
+            "issues": [
+              "WATER_LEAKAGE",
+              "WATERLOGGING"
+            ]
+          },
+          {
+            "step_number": 2,
+            "department": "STORM_WATER_DRAINAGE",
+            "department_name": "Storm Water Drainage Department",
+            "action": "Address WATERLOGGING issues",
+            "reason": "Clear garbage blocking drains before drain repair",
+            "estimated_hours": 8,
+            "depends_on": [],
+            "resources": [
+              "Drain cleaning machines",
+              "Dewatering pumps",
+              "CCTV drain inspection units",
+              "Emergency response teams"
+            ],
+            "issues": [
+              "WATERLOGGING"
+            ]
+          },
+          {
+            "step_number": 3,
+            "department": "ROADS_DEPT",
+            "department_name": "Roads & Infrastructure Department",
+            "action": "Address ROAD_DAMAGE, POTHOLE issues",
+            "reason": "Road repairs are wasted if underlying water/drainage issues persist",
+            "estimated_hours": 24,
+            "depends_on": [
+              "WATER_BOARD",
+              "STORM_WATER_DRAINAGE"
+            ],
+            "resources": [
+              "Asphalt paving crews",
+              "Road repair machinery",
+              "Traffic management units",
+              "Barricades and signage"
+            ],
+            "issues": [
+              "ROAD_DAMAGE",
+              "POTHOLE"
+            ]
+          }
+        ],
+        "rationale": "Fallback mode active. Evaluated 7 reports against dependency graph.",
+        "approved": false,
+        "approved_by": "",
+        "approved_at": ""
+      },
+      "resolution": {},
+      "sla": {
+        "deadline": "2026-10-06T01:06:50.992440+05:30",
+        "reminders_sent": 0,
+        "escalated": false,
+        "escalation_reason": "",
+        "original_deadline": "2026-10-06T01:06:50.992440+05:30"
+      },
+      "agent_log": [],
+      "plan": {
+        "steps": [
+          {
+            "step_id": 1,
+            "goal": "Query civic infrastructure dependency graph",
+            "reason": "Map potential cascading failures across municipal utility layers.",
+            "tool_suggested": "query_dependency_graph",
+            "status": "completed",
+            "outcome": "Identified typical causal links."
+          },
+          {
+            "step_id": 2,
+            "goal": "Check 48-hour precipitation forecast",
+            "reason": "Heavy rainfall can severely exacerbate drainage backflow and structural washouts.",
+            "tool_suggested": "get_weather_forecast",
+            "status": "completed",
+            "outcome": "Evaluated precipitation probability and rain intensity."
+          },
+          {
+            "step_id": 3,
+            "goal": "Scan radius for schools, hospitals, and child care facilities",
+            "reason": "Civic impact priority escalates when sensitive populations are within the hazard radius.",
+            "tool_suggested": "find_nearby_sensitive_sites",
+            "status": "completed",
+            "outcome": "Sensitive site proximity evaluated."
+          },
+          {
+            "step_id": 4,
+            "goal": "Search episodic incident memory for historical repair outcomes",
+            "reason": "Check if this location suffered prior reopened repairs or required specific contractor techniques.",
+            "tool_suggested": "search_incident_memory",
+            "status": "completed",
+            "outcome": "Queried historical episodic database."
+          },
+          {
+            "step_id": 5,
+            "goal": "Synthesize prioritized multi-department dispatch plan",
+            "reason": "Coordinate sequential agency response respecting underground-to-surface utility precedence.",
+            "tool_suggested": "none",
+            "status": "pending",
+            "outcome": ""
+          }
+        ],
+        "revisions": 0,
+        "rationale": "Formulated 5-step dynamic plan for 7-report cluster (hazard level: STANDARD)."
+      },
+      "memory_used": [
+        {
+          "incident_id": "INC-2025-102",
+          "ward": "Ward 7 - Andheri East",
+          "distance_m": 2453.5,
+          "chain": [
+            "WATER_LEAKAGE",
+            "ROAD_DAMAGE",
+            "POTHOLE"
+          ],
+          "outcome": "resolved",
+          "lesson": "Water main valve closure requires coordinated traffic police notification during peak morning school hours.",
+          "operator_edits": "Added traffic diversion plan due to school bus route",
+          "similarity": 0.45,
+          "influence": "Prior incident in ward was CRITICAL. Elevated risk factor recommended."
+        }
+      ],
+      "review_flags": [
+        {
+          "reason": "Low confidence hypothesis (0.58 < 0.60)",
+          "raised_by": "ROOT_CAUSE_AGENT",
+          "urgency": "MEDIUM",
+          "timestamp": "2026-10-05T13:06:50.900582+05:30"
+        }
+      ],
+      "stage_status": {},
+      "reasoning_mode": "deterministic_fallback",
+      "tools_used": [
+        "query_dependency_graph",
+        "get_weather_forecast",
+        "get_historical_incidents"
+      ],
+      "tool_traces": [
+        {
+          "tool_name": "get_weather_forecast",
+          "result": {
+            "available": true,
+            "rain_risk_pct": 0,
+            "max_precipitation_mm": 0.0,
+            "heavy_rain_expected": false,
+            "forecast_hours_checked": 24,
+            "summary": "Next 24h max rain risk: 0% (0.0mm)"
+          }
+        },
+        {
+          "tool_name": "get_historical_incidents",
+          "result": {
+            "available": true,
+            "prior_incidents": [],
+            "total_nearby": 0,
+            "has_repeats": false,
+            "summary": "Found 0 prior incident(s) within 180m"
+          }
+        }
+      ],
+      "agent_trace": [
+        {
+          "step": 1,
+          "type": "plan",
+          "agent": "Planner Agent",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Formulated 5-step plan (0 revisions)",
+          "rationale_summary": "Formulated 5-step dynamic plan for 7-report cluster (hazard level: STANDARD).",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:06:50.900549+05:30"
+        },
+        {
+          "step": 2,
+          "type": "model_call",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Offline deterministic fallback engine active",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:06:50.899621+05:30"
+        },
+        {
+          "step": 3,
+          "type": "tool_call",
+          "tool_name": "query_dependency_graph",
+          "arguments": {
+            "issue_types": [
+              "WATER_LEAKAGE",
+              "WATERLOGGING",
+              "ROAD_DAMAGE",
+              "POTHOLE"
+            ]
+          },
+          "result_summary": "Queried dependency graph for 4 issue types",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T13:06:50.899621+05:30"
+        },
+        {
+          "step": 4,
+          "type": "tool_result",
+          "tool_name": "query_dependency_graph",
+          "arguments": null,
+          "result_summary": "Identified cascade chain: ['WATER_LEAKAGE', 'ROAD_DAMAGE', 'POTHOLE']",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T13:06:50.899621+05:30"
+        },
+        {
+          "step": 5,
+          "type": "final",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Deterministic hypothesis: Root cause analysis identifies a cascading infrastructure failure: WATER_LEAKAGE -> ROAD_DAMAGE -> P",
+          "latency_ms": 0.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:06:50.899621+05:30"
+        }
+      ],
+      "reflection": {
+        "verdict": "approved",
+        "iterations": 1,
+        "issues": [],
+        "checks": [
+          {
+            "name": "causal_graph_alignment",
+            "passed": true,
+            "detail": "All links valid in civic dependency graph."
+          },
+          {
+            "name": "grounded_evidence",
+            "passed": true,
+            "detail": "Evidence items grounded in reported symptoms or sensor inputs."
+          },
+          {
+            "name": "confidence_consistency",
+            "passed": true,
+            "detail": "Confidence (0.58) is consistent with evidence breadth."
+          },
+          {
+            "name": "impact_formula_and_priority",
+            "passed": true,
+            "detail": "Impact score matches breakdown formula and priority tier thresholds."
+          },
+          {
+            "name": "sensitive_sites_proximity",
+            "passed": true,
+            "detail": "Proximity risk correctly reflects local sensitive facilities."
+          },
+          {
+            "name": "topological_department_order",
+            "passed": true,
+            "detail": "Response plan respects departmental topological execution order."
+          }
+        ]
+      },
+      "nearby_sites": []
+    },
+    {
+      "incident_id": "INC-2026-003",
+      "status": "UNDER_REVIEW",
+      "classification": "HIGH_CONFIDENCE_CONNECTED_INCIDENT",
+      "created_at": "2026-10-05T13:13:04.728274+05:30",
+      "updated_at": "2026-10-05T13:13:04.728291+05:30",
+      "connected_reports": [
+        "CIV-2026-1008",
+        "CIV-2026-1010",
+        "CIV-2026-1011",
+        "CIV-2026-1007",
+        "CIV-2026-1009"
+      ],
+      "cluster": {
+        "radius_m": 36.9,
+        "time_window_days": 7,
+        "center_lat": 19.0721,
+        "center_lon": 72.85607999999999,
+        "report_count": 5
+      },
+      "perception_results": [
+        {
+          "report_id": "CIV-2026-1008",
+          "issue_type": "WATERLOGGING",
+          "severity": "MEDIUM",
+          "confidence": 0.85,
+          "evidence_text": "Moderate waterlogging in market area. Water level reaching shop entrances. Blocked drain visible as contributing factor. Stagnant water with debris.",
+          "image_filename": "waterlogging_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: waterlogging",
+            "Observed severity level assessed as medium",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1010",
+          "issue_type": "DRAIN_BLOCKAGE",
+          "severity": "MEDIUM",
+          "confidence": 0.84,
+          "evidence_text": "Partially blocked drain near bus stop. Floating debris reducing flow capacity. Water backing up at drain inlet. Secondary blockage developing.",
+          "image_filename": "drain_02.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: drain blockage",
+            "Observed severity level assessed as medium",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1011",
+          "issue_type": "WATERLOGGING",
+          "severity": "HIGH",
+          "confidence": 0.88,
+          "evidence_text": "Severe stagnant water with visible algae growth indicating multi-day accumulation. Green discoloration suggests health hazard. Mosquito breeding conditions present.",
+          "image_filename": "waterlogging_03.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: waterlogging",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1007",
+          "issue_type": "DRAIN_BLOCKAGE",
+          "severity": "HIGH",
+          "confidence": 0.88,
+          "evidence_text": "Drain mouth completely blocked with plastic waste and construction debris. No water flow visible. Surrounding area shows water accumulation from blocked outflow.",
+          "image_filename": "drain_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: drain blockage",
+            "Observed severity level assessed as high",
+            "Visual validation matches known demographic seeds"
+          ]
+        },
+        {
+          "report_id": "CIV-2026-1009",
+          "issue_type": "GARBAGE_OVERFLOW",
+          "severity": "MEDIUM",
+          "confidence": 0.86,
+          "evidence_text": "Overflowing garbage collection point. Mixed waste including organic and plastic. Waste mixing with waterlogged area creating contamination. Stray animals scavenging.",
+          "image_filename": "garbage_01.jpg",
+          "visual_evidence": [
+            "Observed defect matching category: garbage overflow",
+            "Observed severity level assessed as medium",
+            "Visual validation matches known demographic seeds"
+          ]
+        }
+      ],
+      "root_cause": {
+        "hypothesis": "Root cause analysis identifies a cascading infrastructure failure: GARBAGE_OVERFLOW -> DRAIN_BLOCKAGE -> WATERLOGGING. The evidence suggests that GARBAGE_OVERFLOW triggered a chain of downstream effects through Root cause, Loose garbage enters and blocks nearby drain inlets. This cascade pattern is consistent with 3 distinct issue types observed within a concentrated geographic area.",
+        "confidence": 0.68,
+        "chain": [
+          "GARBAGE_OVERFLOW",
+          "DRAIN_BLOCKAGE",
+          "WATERLOGGING"
+        ],
+        "disclaimer": "AI-generated civic incident hypothesis. Physical inspection recommended.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "get_historical_incidents"
+        ],
+        "reasoning_notes": "Fallback mode active. Evaluated 5 reports against dependency graph.",
+        "nearby_sites": []
+      },
+      "impact_score": {
+        "score": 79.5,
+        "priority": "HIGH",
+        "breakdown": {
+          "severity_score": 80,
+          "infrastructure_proximity": 85,
+          "people_affected": 90,
+          "duration": 50,
+          "repeat_reports": 80,
+          "secondary_risk": 80
+        },
+        "explanation": "Impact score of 79.5/100 classified as HIGH. Key factors: severity at 80/100, infrastructure proximity at 85/100, and secondary risk at 80/100. The cascading nature of 3 interconnected issue types over 2.1 days significantly elevates the overall impact.",
+        "tools_used": [
+          "query_dependency_graph",
+          "get_weather_forecast",
+          "get_historical_incidents"
+        ]
+      },
+      "response_plan": {
+        "steps": [
+          {
+            "step_number": 1,
+            "department": "WATER_BOARD",
+            "department_name": "Municipal Water Supply & Sewerage Board",
+            "action": "Address WATERLOGGING issues",
+            "reason": "Water supply fixes are typically root-cause and should go first",
+            "estimated_hours": 24,
+            "depends_on": [],
+            "resources": [
+              "Pipe repair crews",
+              "Emergency water tankers",
+              "Pumping equipment",
+              "Leak detection units"
+            ],
+            "issues": [
+              "WATERLOGGING"
+            ]
+          },
+          {
+            "step_number": 2,
+            "department": "STORM_WATER_DRAINAGE",
+            "department_name": "Storm Water Drainage Department",
+            "action": "Address WATERLOGGING, DRAIN_BLOCKAGE issues",
+            "reason": "Clear garbage blocking drains before drain repair",
+            "estimated_hours": 16,
+            "depends_on": [
+              "SOLID_WASTE_MGMT"
+            ],
+            "resources": [
+              "Drain cleaning machines",
+              "Dewatering pumps",
+              "CCTV drain inspection units",
+              "Emergency response teams"
+            ],
+            "issues": [
+              "WATERLOGGING",
+              "DRAIN_BLOCKAGE"
+            ]
+          },
+          {
+            "step_number": 3,
+            "department": "SOLID_WASTE_MGMT",
+            "department_name": "Solid Waste Management Department",
+            "action": "Address DRAIN_BLOCKAGE, GARBAGE_OVERFLOW issues",
+            "reason": "Garbage clearance can proceed independently",
+            "estimated_hours": 24,
+            "depends_on": [],
+            "resources": [
+              "Garbage collection trucks",
+              "Mechanized sweepers",
+              "Bio-hazard cleanup teams",
+              "Waste segregation units"
+            ],
+            "issues": [
+              "DRAIN_BLOCKAGE",
+              "GARBAGE_OVERFLOW"
+            ]
+          }
+        ],
+        "rationale": "Fallback mode active. Evaluated 5 reports against dependency graph.",
+        "approved": false,
+        "approved_by": "",
+        "approved_at": ""
+      },
+      "resolution": {},
+      "sla": {
+        "deadline": "2026-10-06T13:13:15.360556+05:30",
+        "reminders_sent": 0,
+        "escalated": false,
+        "escalation_reason": "",
+        "original_deadline": "2026-10-06T13:13:15.360556+05:30"
+      },
+      "agent_log": [],
+      "plan": {
+        "steps": [
+          {
+            "step_id": 1,
+            "goal": "Query civic infrastructure dependency graph",
+            "reason": "Map potential cascading failures across municipal utility layers.",
+            "tool_suggested": "query_dependency_graph",
+            "status": "completed",
+            "outcome": "Identified typical causal links."
+          },
+          {
+            "step_id": 2,
+            "goal": "Check 48-hour precipitation forecast",
+            "reason": "Heavy rainfall can severely exacerbate drainage backflow and structural washouts.",
+            "tool_suggested": "get_weather_forecast",
+            "status": "completed",
+            "outcome": "Evaluated precipitation probability and rain intensity."
+          },
+          {
+            "step_id": 3,
+            "goal": "Scan radius for schools, hospitals, and child care facilities",
+            "reason": "Civic impact priority escalates when sensitive populations are within the hazard radius.",
+            "tool_suggested": "find_nearby_sensitive_sites",
+            "status": "completed",
+            "outcome": "Sensitive site proximity evaluated."
+          },
+          {
+            "step_id": 4,
+            "goal": "Search episodic incident memory for historical repair outcomes",
+            "reason": "Check if this location suffered prior reopened repairs or required specific contractor techniques.",
+            "tool_suggested": "search_incident_memory",
+            "status": "completed",
+            "outcome": "Queried historical episodic database."
+          },
+          {
+            "step_id": 5,
+            "goal": "Synthesize prioritized multi-department dispatch plan",
+            "reason": "Coordinate sequential agency response respecting underground-to-surface utility precedence.",
+            "tool_suggested": "none",
+            "status": "pending",
+            "outcome": ""
+          }
+        ],
+        "revisions": 0,
+        "rationale": "Formulated 5-step dynamic plan for 5-report cluster (hazard level: STANDARD)."
+      },
+      "memory_used": [],
+      "review_flags": [],
+      "stage_status": {},
+      "reasoning_mode": "deterministic_fallback",
+      "tools_used": [
+        "query_dependency_graph",
+        "get_weather_forecast",
+        "get_historical_incidents"
+      ],
+      "tool_traces": [
+        {
+          "tool_name": "get_weather_forecast",
+          "result": {
+            "available": true,
+            "rain_risk_pct": 0,
+            "max_precipitation_mm": 0.0,
+            "heavy_rain_expected": false,
+            "forecast_hours_checked": 24,
+            "summary": "Next 24h max rain risk: 0% (0.0mm)"
+          }
+        },
+        {
+          "tool_name": "get_historical_incidents",
+          "result": {
+            "available": true,
+            "prior_incidents": [],
+            "total_nearby": 0,
+            "has_repeats": false,
+            "summary": "Found 0 prior incident(s) within 180m"
+          }
+        }
+      ],
+      "agent_trace": [
+        {
+          "step": 1,
+          "type": "plan",
+          "agent": "Planner Agent",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Formulated 5-step plan (0 revisions)",
+          "rationale_summary": "Formulated 5-step dynamic plan for 5-report cluster (hazard level: STANDARD).",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:13:15.240169+05:30"
+        },
+        {
+          "step": 2,
+          "type": "model_call",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Offline deterministic fallback engine active",
+          "latency_ms": 1.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:13:15.238040+05:30"
+        },
+        {
+          "step": 3,
+          "type": "tool_call",
+          "tool_name": "query_dependency_graph",
+          "arguments": {
+            "issue_types": [
+              "WATERLOGGING",
+              "DRAIN_BLOCKAGE",
+              "GARBAGE_OVERFLOW"
+            ]
+          },
+          "result_summary": "Queried dependency graph for 3 issue types",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T13:13:15.238040+05:30"
+        },
+        {
+          "step": 4,
+          "type": "tool_result",
+          "tool_name": "query_dependency_graph",
+          "arguments": null,
+          "result_summary": "Identified cascade chain: ['GARBAGE_OVERFLOW', 'DRAIN_BLOCKAGE', 'WATERLOGGING']",
+          "latency_ms": 0.5,
+          "error": null,
+          "timestamp": "2026-10-05T13:13:15.238040+05:30"
+        },
+        {
+          "step": 5,
+          "type": "final",
+          "tool_name": null,
+          "arguments": null,
+          "result_summary": "Deterministic hypothesis: Root cause analysis identifies a cascading infrastructure failure: GARBAGE_OVERFLOW -> DRAIN_BLOCKAG",
+          "latency_ms": 0.0,
+          "error": null,
+          "timestamp": "2026-10-05T13:13:15.238040+05:30"
+        }
+      ],
+      "reflection": {
+        "verdict": "revised",
+        "iterations": 2,
+        "issues": [
+          "Topological inversion: Step for STORM_WATER_DRAINAGE follows a downstream department step."
+        ],
+        "checks": [
+          {
+            "name": "causal_graph_alignment",
+            "passed": true,
+            "detail": "All links valid in civic dependency graph."
+          },
+          {
+            "name": "grounded_evidence",
+            "passed": true,
+            "detail": "Evidence items grounded in reported symptoms or sensor inputs."
+          },
+          {
+            "name": "confidence_consistency",
+            "passed": true,
+            "detail": "Confidence (0.68) is consistent with evidence breadth."
+          },
+          {
+            "name": "impact_formula_and_priority",
+            "passed": true,
+            "detail": "Impact score matches breakdown formula and priority tier thresholds."
+          },
+          {
+            "name": "sensitive_sites_proximity",
+            "passed": true,
+            "detail": "Proximity risk correctly reflects local sensitive facilities."
+          },
+          {
+            "name": "topological_department_order",
+            "passed": true,
+            "detail": "Response plan respects departmental topological execution order."
+          }
+        ]
+      },
+      "nearby_sites": []
+    }
+  ],
+  "total": 3
+}

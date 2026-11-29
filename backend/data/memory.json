@@ -1,0 +1,63 @@
+{
+  "memories": [
+    {
+      "incident_id": "INC-2025-089",
+      "ward": "Ward 5 - Bandra West",
+      "location": {
+        "latitude": 19.0596,
+        "longitude": 72.8295
+      },
+      "chain": [
+        "POTHOLE",
+        "ROAD_DAMAGE"
+      ],
+      "final_priority": "HIGH",
+      "response_plan_summary": "Cold-mix asphalt patch by Roads Dept",
+      "outcome": "reopened",
+      "operator_edits": "Required sub-surface compaction before sealing",
+      "lesson": "Sub-surface water infiltration causes rapid asphalt disintegration within 3 weeks if foundation is not dry-compacted first.",
+      "reopened_count": 2,
+      "timestamp": "2025-11-14T10:00:00+05:30"
+    },
+    {
+      "incident_id": "INC-2025-102",
+      "ward": "Ward 7 - Andheri East",
+      "location": {
+        "latitude": 19.1136,
+        "longitude": 72.8697
+      },
+      "chain": [
+        "WATER_LEAKAGE",
+        "ROAD_DAMAGE",
+        "POTHOLE"
+      ],
+      "final_priority": "CRITICAL",
+      "response_plan_summary": "Sewerage pipeline isolation before road re-tarring",
+      "outcome": "resolved",
+      "operator_edits": "Added traffic diversion plan due to school bus route",
+      "lesson": "Water main valve closure requires coordinated traffic police notification during peak morning school hours.",
+      "reopened_count": 0,
+      "timestamp": "2025-12-02T14:30:00+05:30"
+    },
+    {
+      "incident_id": "INC-2025-115",
+      "ward": "Ward 4 (F/North) - Dadar East",
+      "location": {
+        "latitude": 19.0180,
+        "longitude": 72.8480
+      },
+      "chain": [
+        "WATER_MAIN_BURST",
+        "ROAD_CAVEOUT",
+        "TRAFFIC_GRIDLOCK"
+      ],
+      "final_priority": "CRITICAL",
+      "response_plan_summary": "Hydraulic main pressure valve isolation followed by traffic diversion",
+      "outcome": "resolved",
+      "operator_edits": "Required simultaneous coordination with Dadar Traffic Division",
+      "lesson": "Dadar East water main pressure drops trigger cavitation under asphalt within 45 minutes; requires dual-team alert.",
+      "reopened_count": 0,
+      "timestamp": "2025-12-18T09:15:00+05:30"
+    }
+  ]
+}
