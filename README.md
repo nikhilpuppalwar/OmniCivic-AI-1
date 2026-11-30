@@ -44,6 +44,21 @@ For hackathon demos, `/login` provides **1-click Demo Login** buttons for **Citi
 
 ---
 
+## 🐳 One-Command Docker Startup
+
+Requires [Docker Desktop](https://www.docker.com/products/docker-desktop/) (with Docker Compose v2):
+
+```bash
+docker compose up --build
+```
+
+- **Frontend:** `http://localhost:3000`
+- **Backend API:** `http://localhost:8000` · Swagger: `http://localhost:8000/docs` · Health: `http://localhost:8000/health`
+- **MongoDB:** `localhost:27017` (automatically seeded on first boot; persisted in the `mongo_data` volume)
+- Stop containers: `docker compose down` (add `-v` to wipe the database volume and re-seed fresh)
+
+---
+
 ## 🚀 Quick Local Startup
 
 ### 1. Backend (FastAPI + MongoDB)

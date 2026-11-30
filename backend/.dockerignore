@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+.env.*
+.secret.key
+.operator_token
+data/provider_configs.enc.json
+uploads/
+tests/
